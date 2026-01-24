@@ -1,0 +1,19 @@
+import inspect
+import Goldsby_ProgrammingExericse_1  # replace with your assignment name (without .py)
+
+#replace docstring_example with your assignment name in the next 2 lines of code
+with open("Goldsby_ProgrammingExericse_1n_doc.txt", "w") as doc:
+    doc.write(f"# Technical Design Document: {Goldsby_ProgrammingExericse_1.__name__}\n\n")
+    #replace with your name, the date, and the description of the program
+    doc.write(f"# Name: Roman Goldsby\n")
+    doc.write(f"# Date: January 21, 2026\n")
+    doc.write(f"# Program Description: Ticket purchasing simulation program\n\n")
+
+    #replace docstring_example with your assignment name 
+    for name, func in inspect.getmembers(Goldsby_ProgrammingExericse_1, inspect.isfunction):
+        doc.write(f"## Function: {name}\n")
+        doc.write(f"{inspect.getdoc(func)}\n\n")
+    
+    #replace with link to your repository
+    #doc.write(f"#Link to your repository: https://github.com/rg-scf/COP2373-scf-prgmcon2")
+print('Complete')
