@@ -1,0 +1,51 @@
+# Technical Design Document: Goldsby_ProgrammingExericse_1
+
+# Name: Roman Goldsby
+# Date: January 21, 2026
+# Program Description: Ticket purchasing simulation program
+
+## Function: get_ticket_input
+Docstring for get_ticket_input
+Pompts user to enter desired tickets
+No parameters
+No variables used
+Logical steps
+    Prompt user input
+    Return integer value
+Returns integer value for desired tickets
+
+## Function: main
+Docstring for main
+Main function to run ticket purchasing simulation
+No parameters
+Variables
+remaining: int, tickets left to purchase
+buyers: int, total number of buyers
+Logical steps
+    Initialize remaining to 20 and buyers to 0
+    While remaining tickets > 0
+        Get user input for desired tickets
+        Call purchase_approver to update remaining and buyers
+        Print remaining tickets
+    Print total buyers after loop ends
+Returns nothing
+
+## Function: purchase_approver
+Docstring for purchase_approver
+Checks if desired amount is valid and updates parameters if so
+:param remaining: int, remaining tickets available
+:param buyers: int, total lot ticket transactions
+:param wanted: int, number of tickets user wants
+Variables
+remaining: int, decreased only when valid purchase
+buyers: int, increased only when valid purchase
+wanted: int, number of tickets input
+Logical steps
+    Check if wanted is between 1 and 4
+    If not valid return unchanged
+    Check if wanted exceeds remaining
+    If remaining tickets is not enough return unchanged
+    If valid subtract wanted from remaining and increase buyers by 1
+    Return updated tuple
+Returns new remaining and new buyers
+
